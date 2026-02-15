@@ -32,3 +32,25 @@ ul {
     gap: 16px;
     list-style-type: none;
 }
+
+.container {
+    display: flex;
+    gap: 16px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.wrapper {
+    width: 50%;
+    height: auto;
+    flex: 1 1 auto;
+}
+
+.image {
+    display: flex;
+    align-items: center;
+}
