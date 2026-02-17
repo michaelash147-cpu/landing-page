@@ -23,9 +23,14 @@ body {
     color: #F9FAF8;
 }
 
+ul {
+    margin: 0;
+}
+
 .header {
     display: flex;
     justify-content: space-between;
+    margin: 25px 0;
 }
 
 ul {
