@@ -55,3 +55,11 @@ img {
     display: flex;
     align-items: center;
 }
+
+button {
+    background-color: #3882F6;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 15px;
+    border: none;
+}
