@@ -81,12 +81,12 @@ button {
 }
 
 .content {
-    display: flex;
+    display: flex; 
     flex-direction: column;
     align-items: center;
 }
 
-.content h1 {
+.quote h1 {
     margin-top: 45px;
     margin-bottom: 0;
 }
@@ -144,6 +144,45 @@ blockquote {
 }
 
 .signup {
-    padding: 45px 200px;
-    background-color: #3882F6;
+   padding: 10px 200px 48px;
 }
+
+.signupcontainer {
+    background-color: #3882F6;
+    border-radius: 3px;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+}
+
+.textbox {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: white;
+    margin: 25px;
+}
+
+.textbox h1, p {
+    margin: 0;
+}
+
+.buttonbox button {
+    border: solid white 2px;
+    padding: 10px;
+}
+
+.buttonbox {
+    display: flex;
+    align-items: flex-end;
+    padding: 10px;
+}
+
+.footer {
+    text-align: center;
+    background-color: #1F2937;
+    color: white;
+    padding: 20px
+}
+
+
